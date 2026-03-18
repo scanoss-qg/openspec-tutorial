@@ -1,0 +1,28 @@
+# OpenSpec custom schema — CryptoScan project
+# Activate with: openspec config schema
+# Then run: openspec update
+
+change:
+  artifacts:
+    - name: proposal
+      description: What we're building and why. In Scope / Out of Scope / Success Criteria.
+
+    - name: specs
+      description: |
+        Delta spec using RFC 2119 (MUST/SHOULD/MAY) and Given/When/Then scenarios.
+        Mark changes as ADDED, MODIFIED, or REMOVED.
+
+    - name: security-review
+      description: |
+        Security implications of this change.
+        - Does this change affect cryptographic detection rules?
+        - Does this change affect how findings are reported to users?
+        - Are there any false positive / false negative risks?
+
+    - name: design
+      description: Technical approach, data structures, alternatives considered.
+
+    - name: tasks
+      description: |
+        Atomic implementation checklist.
+        Each task must be independently implementable and testable.
